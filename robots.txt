@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://year.utopia-ft.com/sitemap.xml

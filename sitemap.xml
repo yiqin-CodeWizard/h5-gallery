@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://year.utopia-ft.com/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/rabbit-hole.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/rabbit-hole.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/rabbit-hole-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/rabbit-hole.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/rabbit-hole-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/rabbit-hole.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/rabbit-hole-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/rabbit-hole.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/mocha.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/mocha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/mocha-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/mocha.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/mocha-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/mocha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/mocha-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/mocha.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/mercury.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/mercury.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/mercury-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/mercury.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/mercury-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/mercury.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/mercury-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/mercury.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/earth-calling.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/earth-calling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/earth-calling-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/earth-calling.html"/>
+  </url>
+  <url>
+    <loc>https://year.utopia-ft.com/earth-calling-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://year.utopia-ft.com/earth-calling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://year.utopia-ft.com/earth-calling-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://year.utopia-ft.com/earth-calling.html"/>
+  </url>
+</urlset>
